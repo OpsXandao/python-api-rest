@@ -1,4 +1,4 @@
-# API REST de Produtos (FastAPI)
+# Python API REST
 
 API simples para cadastro de produtos em memoria usando FastAPI.
 
